@@ -127,7 +127,10 @@ if (isset($_POST['tambah'])) {
 
     <nav class="navbar-admin">
         <div class="logo-admin">
-            <h2>Admin Library</h2>
+            <h2>
+                <span>ADMIN</span>
+                <span>LIBRARY</span>
+            </h2>
         </div>
 
         <ul>

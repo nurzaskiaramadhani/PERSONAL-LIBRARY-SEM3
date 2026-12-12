@@ -162,10 +162,16 @@ body{
     color: #FFFFFF;
     font-family: 'Times New Roman', serif;
     font-weight: bold;
+    font-size: 22px;
 }
 
-/* MENU NAVBAR */
+.logo-admin span:first-child{
+    color: #ffffff;
+}
 
+.logo-admin span:last-child{
+    color: #6ab2ff;
+}
 
 /* LINK NAVBAR */
 .navbar-admin ul {
