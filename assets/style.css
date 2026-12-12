@@ -1,0 +1,818 @@
+body{
+    background: #FFFFFF;
+    margin-bottom: 80px;
+}
+
+.site-header {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 30px 20px 10px;
+}
+
+.header-brand {
+    text-decoration: none;
+}
+
+.header-brand h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.header-brand h1 span:first-child {
+    color: #172B4D;
+}
+
+.header-brand h1 span:last-child {
+    color: #6ab2ff;
+}
+
+.site-header p {
+    color: #505e71;
+    font-size: 15px;
+    margin-top: 8px;
+    font-family: 'Poppins', sans-serif;
+}
+
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #1B263B; ;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.book-cover {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+    display: block;
+    background-color: #EEF3F9;
+    border-radius: 10px;
+}
+
+.navbar-pengunjung {
+    width: fit-content;
+    margin: 4px auto 35px;
+    padding: 4px 6px;
+    background: linear-gradient(
+        90deg,
+        #1B263B,
+        #586170);
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(23, 43, 77, 0.15);
+}
+
+.navbar-pengunjung ul {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-pengunjung a {
+    display: block;
+    text-decoration: none;
+    color: #FFFFFF;
+    padding: 8px 22px;
+    border-radius: 30px;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.navbar-pengunjung a:hover,
+.navbar-pengunjung a.active {
+    background-color: #6c7782;
+    color: #FFFFFF;
+}
+
+.hero {
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 65px 70px;
+    background-color: #EEF3F9;
+    border-radius: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-label {
+    color: #505e71;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero-content h2 {
+    color: #172B4D;
+    font-size: 45px;
+    line-height: 1.2;
+    margin: 0 0 20px;
+}
+
+.hero-description {
+    color: #505e71;
+    font-size: 16px;
+    line-height: 1.4;
+    max-width: 500px;
+    margin-bottom: 28px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #172B4D;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: #A9C7E8;
+    color: #172B4D;
+}
+
+/* Ilustrasi Hero */
+
+.hero-illustration {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-books {
+    width: 100%;
+    max-width: 480px;
+    min-height: 350px;
+    padding: 35px 25px;
+
+    background-color: #D9E6F3;
+    border-radius: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.hero-book-card {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-book-card img {
+    max-height: 230px;
+    filter: drop-shadow(3px 5px 5px rgba(23, 43, 77, 0.15));
+    transition: transform 0.3s ease;
+}
+
+.hero-book-card img:hover {
+    transform: translateY(-8px);
+}
+
+.rekomendasi {
+    max-width: 1200px;
+    margin: 0 auto 80px;
+    padding: 20px;
+    text-align: center;
+}
+
+.rekomendasi h2 {
+    color: #172B4D;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.rekomendasi > p {
+    color: #505e71;
+    font-size: 15px;
+    font-family: 'Popppins', sans-serif;
+    margin-bottom: 35px;
+}
+
+.book-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.book-card {
+    background-color: #FFFFFF;
+    border: 1px solid #D9DEE7;
+    border-radius: 15px;
+    padding: 18px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(23, 43, 77, 0.06);
+    transition: 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px rgba(23, 43, 77, 0.12);
+}
+
+.book-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background-color: #EEF3F9;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.book-card h3 {
+    color: #172B4D;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.book-card p {
+    font-family: 'Poppins', sans-serif;
+    color: #64748B;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.book-card a {
+    display: inline-block;
+    color: #172B4D;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.book-card a:hover {
+    color: #7A9FCB;
+}
+
+.katalog-page {
+    max-width: 1200px;
+    margin: 0 auto 80px;
+    padding: 20px;
+}
+
+/* Heading */
+
+.katalog-heading {
+    text-align: center;
+    margin: 12px 0 45px;
+}
+
+.katalog-label {
+    color: #64748B;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.katalog-deskripsi{
+    font-family: 'Poppins', sans-serif;
+}
+
+.katalog-heading h1 {
+    color: #172B4D;
+    font-size: 36px;
+    margin: 0 0 12px;
+}
+
+.katalog-heading > p:last-child {
+    color: #64748B;
+    font-size: 15px;
+}
+
+/* Book Grid */
+
+.katalog-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Book Card */
+
+.kartu-buku {
+    background-color: #FFFFFF;
+    border: 1px solid #D9DEE7;
+    border-radius: 16px;
+    padding: 18px;
+
+    box-shadow: 0 4px 12px rgba(23, 43, 77, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.kartu-buku:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(23, 43, 77, 0.12);
+}
+
+/* Book Cover */
+
+.kartu-buku .book-cover {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+    display: block;
+
+    background-color: #EEF3F9;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+/* Empty Cover */
+
+.cover-kosong {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #EEF3F9;
+    color: #64748B;
+    font-size: 13px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+/* Book Information */
+
+.info-buku{
+    font-family: 'Poppins', sans-serif;
+}
+
+.info-buku h3 {
+    color: #172B4D;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.info-buku a{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.penulis-buku {
+    color: #505e71;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.tahun-buku,
+.stok-buku {
+    color: #505e71;
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+/* Detail Button */
+
+.btn-detail {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+
+    background-color: #172B4D;
+    color: #FFFFFF;
+
+    padding: 11px 15px;
+    border-radius: 25px;
+
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 18px;
+
+    transition: 0.3s ease;
+}
+
+.btn-detail:hover {
+    background-color: #A9C7E8;
+    color: #172B4D;
+}
+
+/* Empty Catalog */
+
+.katalog-kosong {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #64748B;
+    padding: 40px 15px;
+}
+
+.detail-buku {
+    max-width: 1100px;
+    margin: 10px auto 80px;
+    padding: 20px;
+}
+
+/* Tombol Kembali */
+
+.btn-kembali {
+    display: inline-block;
+    color: #505e71;
+    text-decoration: none;
+    font-size: 15px;
+    margin-bottom: 25px;
+    transition: 0.3s ease;
+}
+
+.btn-kembali:hover {
+    color: #172B4D;
+}
+
+/* Konten Detail */
+
+.detail-konten {
+    display: flex;
+    align-items: flex-start;
+    gap: 55px;
+
+    background-color: #EEF3F9;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+/* Cover Buku */
+
+.cover-detail {
+    width: 100%;
+    max-width: 280px;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+    display: block;
+
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 12px;
+
+    box-shadow: 0 8px 20px rgba(23, 43, 77, 0.12);
+}
+
+.detail-konten .cover-kosong {
+    width: 100%;
+    max-width: 280px;
+    aspect-ratio: 2 / 3;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #FFFFFF;
+    color: #64748B;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Informasi Buku */
+
+.informasi-buku {
+    flex: 1;
+    min-width: 0;
+}
+
+.informasi-buku h1 {
+    color: #172B4D;
+    font-size: 32px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.informasi-buku > p {
+    color: #505e71;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.informasi-buku strong {
+    color: #172B4D;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Status Buku */
+
+.status-tersedia {
+    color: #247A55;
+    font-weight: bold;
+}
+
+.status-habis {
+    color: #B54747;
+    font-weight: bold;
+}
+
+/* Sinopsis */
+
+.informasi-buku h3 {
+    color: #172B4D;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 12px;
+}
+
+.informasi-buku h3 + p {
+    color: #505e71;
+    font-size: 16px;
+    line-height: 1.4;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Tombol Pinjam */
+
+.btn-pinjam {
+    display: inline-block;
+    margin-top: 25px;
+
+    background-color: #172B4D;
+    color: #FFFFFF;
+
+    text-decoration: none;
+    padding: 8px 24px;
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.btn-pinjam:hover {
+    background-color: #A9C7E8;
+    color: #172B4D;
+}
+
+/* Tombol Stok Habis */
+
+.btn-stok-habis {
+    margin-top: 25px;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 30px;
+
+    background-color: #D9DEE7;
+    color: #64748B;
+
+    font-size: 14px;
+    cursor: not-allowed;
+}
+
+.form-peminjaman {
+    max-width: 900px;
+    margin: 10px auto 100px;
+    padding: 20px;
+}
+
+/* Heading */
+
+.form-heading {
+    text-align: center;
+    margin: 15px 0 35px;
+}
+
+.form-label {
+    color: #64748B;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.form-heading h1 {
+    color: #172B4D;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.form-heading > p:last-child {
+    color: #64748B;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Kotak Form */
+
+.form-konten {
+    background-color: #EEF3F9;
+    padding: 35px;
+    border-radius: 20px;
+}
+
+/* Judul Bagian */
+
+.identitas-peminjam h2,
+.pilihan-heading h2 {
+    color: #172B4D;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.identitas-peminjam > p,
+.pilihan-heading > p {
+    color: #64748B;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 25px;
+}
+
+/* Input Identitas */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label,
+.jumlah-pilihan label {
+    display: block;
+    color: #172B4D;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 16px;
+
+    border: 1px solid #D9DEE7;
+    border-radius: 10px;
+
+    background-color: #FFFFFF;
+    color: #172B4D;
+
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+
+    transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.jumlah-pilihan input:focus {
+    border-color: #7A9FCB;
+    box-shadow: 0 0 0 3px rgba(122, 159, 203, 0.15);
+}
+
+/* Pilihan Buku */
+
+.pilihan-koleksi {
+    margin-top: 40px;
+}
+
+.pilihan-heading {
+    margin-bottom: 20px;
+}
+
+.daftar-pilihan {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.pilihan-buku {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    background-color: #FFFFFF;
+    border: 1px solid #D9DEE7;
+    border-radius: 13px;
+
+    padding: 18px 20px;
+
+    transition: 0.3s ease;
+}
+
+.pilihan-buku:hover {
+    border-color: #A9C7E8;
+    box-shadow: 0 5px 14px rgba(23, 43, 77, 0.06);
+}
+
+/* Informasi Buku */
+
+.informasi-pilihan h3 {
+    color: #172B4D;
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.informasi-pilihan p {
+    color: #64748B;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 5px;
+}
+
+.informasi-pilihan span {
+    color: #6ab2ff;
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+
+/* Input Jumlah */
+
+.jumlah-pilihan {
+    width: 110px;
+    flex-shrink: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.jumlah-pilihan input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+
+    border: 1px solid #D9DEE7;
+    border-radius: 9px;
+
+    background-color: #FFFFFF;
+    color: #172B4D;
+
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Catatan */
+
+.catatan-peminjaman {
+    color: #64748B;
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 18px;
+}
+
+/* Tombol Kirim */
+
+.btn-kirim {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: #172B4D;
+    color: #FFFFFF;
+
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.btn-kirim:hover {
+    background-color: #A9C7E8;
+    color: #172B4D;
+}
+
+/* Notifikasi */
+
+.pesan-sukses,
+.pesan-error {
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 20px;
+}
+
+.pesan-sukses {
+    background-color: #E5F4EC;
+    color: #247A55;
+    border: 1px solid #B7DEC8;
+}
+
+.pesan-error {
+    background-color: #FCEAEA;
+    color: #B54747;
+    border: 1px solid #F0C5C5;
+}
