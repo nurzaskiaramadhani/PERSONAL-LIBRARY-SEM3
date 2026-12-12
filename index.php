@@ -33,6 +33,7 @@ if (!$resultHero) {
         <ul>
             <li><a href="index.php" class="<?php echo ($currentPage == 'index') ? 'active' : ''; ?>">Beranda</a></li>
             <li><a href="katalog.php">Katalog</a></li>
+            <li><a href="riwayat.php">Riwayat</a></li>
             <li><a href="admin/login.php">Admin</a></li>
         </ul>
     </nav>

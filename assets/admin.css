@@ -977,3 +977,39 @@ body{
     font-size: 13px;
     font-weight: 300;
 }
+
+.daftar-detail-admin {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.item-detail-admin {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px;
+    background: #F8FAFC;
+    border: 1px solid #D9DEE7;
+    border-radius: 10px;
+}
+
+.item-detail-admin h4 {
+    margin: 0 0 8px;
+    color: #172B4D;
+    font-family: 'Times New Roman', serif;
+    font-size: 18px;
+}
+
+.item-detail-admin p {
+    margin: 5px 0;
+    color: #64748B;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.item-detail-admin form {
+    flex-shrink: 0;
+}

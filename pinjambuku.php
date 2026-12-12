@@ -5,6 +5,7 @@ include 'include/header.php';
 
 $pesan = "";
 $error = "";
+$kodeBerhasil = "";
 
 $idAwal = filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT);
 if (!$idAwal) {
@@ -45,9 +46,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $stmtBuku = mysqli_prepare(
                 $conn,
                 "SELECT judul, stok_tersedia
-                 FROM buku
-                 WHERE id_buku = ?
-                 FOR UPDATE"
+                FROM buku
+                WHERE id_buku = ?
+                FOR UPDATE"
             );
 
             foreach ($pilihan as $idBuku => $jumlahBuku) {
@@ -72,14 +73,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             mysqli_stmt_close($stmtBuku);
 
+            // Buat kode peminjaman unik.
+            $kodePeminjaman = "PL-" . strtoupper(bin2hex(random_bytes(5)));
+
             // Simpan data utama peminjaman.
             $stmtPinjam = mysqli_prepare(
                 $conn,
-                "INSERT INTO peminjaman (nama_peminjam, kontak)
-                 VALUES (?, ?)"
+                "INSERT INTO peminjaman (nama_peminjam, kontak, kode_peminjaman)
+                VALUES (?, ?, ?)"
             );
 
-            mysqli_stmt_bind_param($stmtPinjam, "ss", $nama, $kontak);
+            mysqli_stmt_bind_param($stmtPinjam, "sss", $nama, $kontak, $kodePeminjaman);
             mysqli_stmt_execute($stmtPinjam);
 
             $idPinjam = mysqli_insert_id($conn);
@@ -89,8 +93,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $stmtDetail = mysqli_prepare(
                 $conn,
                 "INSERT INTO detail_peminjaman
-                 (id_pinjam, id_buku, jumlah)
-                 VALUES (?, ?, ?)"
+                (id_pinjam, id_buku, jumlah)
+                VALUES (?, ?, ?)"
             );
 
             foreach ($pilihan as $idBuku => $jumlahBuku) {
@@ -109,8 +113,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             mysqli_commit($conn);
 
-            $pesan = "Pengajuan peminjaman berhasil dikirim! " .
-                     "Silakan tunggu konfirmasi dari admin.";
+            $kodeBerhasil = $kodePeminjaman;
+
+            $pesan = "Pengajuan peminjaman berhasil dikirim!";
 
         } catch (Throwable $e) {
             mysqli_rollback($conn);
@@ -123,9 +128,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 $queryBuku = mysqli_query(
     $conn,
     "SELECT id_buku, judul, penulis, stok_tersedia
-     FROM buku
-     WHERE stok_tersedia > 0
-     ORDER BY judul ASC"
+    FROM buku
+    WHERE stok_tersedia > 0
+    ORDER BY judul ASC"
 );
 
 if (!$queryBuku) {
@@ -147,9 +152,21 @@ if (!$queryBuku) {
     </section>
 
     <?php if ($pesan !== ""): ?>
-        <p class="pesan-sukses">
-            <?= htmlspecialchars($pesan); ?>
-        </p>
+        <div class="pesan-sukses">
+            <h3>Pengajuan Berhasil!</h3>
+
+            <p>
+                Pengajuan peminjamanmu berhasil dikirim. Silakan simpan kode peminjaman berikut.
+            </p>
+
+            <div class="kode-peminjaman">
+                <?= htmlspecialchars($kodeBerhasil); ?>
+            </div>
+
+            <p>
+                Gunakan kode tersebut bersama nomor kontakmu untuk melihat riwayat peminjaman.
+            </p>
+        </div>
     <?php endif; ?>
 
     <?php if ($error !== ""): ?>

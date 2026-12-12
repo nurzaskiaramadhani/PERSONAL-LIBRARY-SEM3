@@ -21,6 +21,7 @@ if (!$query) {
         <ul>
             <li><a href="index.php">Beranda</a></li>
             <li><a href="katalog.php" class="<?php echo ($currentPage == 'katalog') ? 'active' : ''; ?>">Katalog</a></li>
+            <li><a href="riwayat.php">Riwayat</a></li>
             <li><a href="admin/login.php">Admin</a></li>
         </ul>
     </nav>

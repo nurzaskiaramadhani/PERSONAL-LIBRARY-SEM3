@@ -94,7 +94,13 @@ $currentPage = 'peminjaman';
                             $idPinjam = (int) $pinjam['id_pinjam'];
 
                             $queryDetail = mysqli_query($conn, "
-                                SELECT buku.judul, detail_peminjaman.jumlah
+                                SELECT
+                                    detail_peminjaman.id_detail,
+                                    detail_peminjaman.jumlah,
+                                    detail_peminjaman.status_detail,
+                                    detail_peminjaman.tanggal_kembali,
+                                    buku.judul,
+                                    buku.penulis
                                 FROM detail_peminjaman
                                 JOIN buku
                                     ON detail_peminjaman.id_buku = buku.id_buku
@@ -103,17 +109,56 @@ $currentPage = 'peminjaman';
                             ?>
 
                             <?php if ($queryDetail && mysqli_num_rows($queryDetail) > 0): ?>
-                                <ul>
+                                <div class="daftar-detail-admin">
+
                                     <?php while ($detail = mysqli_fetch_assoc($queryDetail)): ?>
-                                        <li>
-                                            <span><?= htmlspecialchars($detail['judul']); ?></span>
-                                            <strong><?= (int) $detail['jumlah']; ?> eksemplar</strong>
-                                        </li>
+
+                                        <div class="item-detail-admin">
+
+                                            <div>
+                                                <h4>
+                                                    <?= htmlspecialchars($detail['judul']); ?>
+                                                </h4>
+
+                                                <p>
+                                                    Penulis:
+                                                    <?= htmlspecialchars($detail['penulis']); ?>
+                                                </p>
+
+                                                <p>
+                                                    Jumlah:
+                                                    <?= (int) $detail['jumlah']; ?> eksemplar
+                                                </p>
+
+                                                <p>
+                                                    Status:
+                                                    <?= htmlspecialchars(ucfirst(str_replace('_', ' ', $detail['status_detail']))); ?>
+                                                </p>
+
+                                                <p>
+                                                    Tanggal Kembali:
+                                                    <?= $detail['tanggal_kembali']? htmlspecialchars($detail['tanggal_kembali']): '-'; ?>
+                                                </p>
+                                            </div>
+
+                                            <?php if ($detail['status_detail'] === 'menunggu_verifikasi'): ?>
+
+                                                <form action="proses_verifikasi_pengembalian.php" method="POST" onsubmit="return confirm('Pastikan buku sudah diterima. Konfirmasi pengembalian ini?');">
+
+                                                    <input type="hidden" name="id_detail" value="<?= (int) $detail['id_detail']; ?>">
+
+                                                    <button type="submit" class="btn-setujui">
+                                                        Konfirmasi Pengembalian
+                                                    </button>
+                                                </form>
+
+                                            <?php endif; ?>
+                                        </div>
                                     <?php endwhile; ?>
-                                </ul>
+                                </div>
                             <?php else: ?>
                                 <p>Belum ada detail buku.</p>
-                            <?php endif; ?>
+                            <?php endif; ?> 
                         </div>
 
                         <?php if ($pinjam['status'] === 'menunggu'): ?>
@@ -127,22 +172,6 @@ $currentPage = 'peminjaman';
 
                                     <button type="submit" name="aksi" value="tolak" class="btn-tolak" onclick="return confirm('Yakin ingin menolak pengajuan ini?');">
                                         Tolak
-                                    </button>
-                                </form>
-                            </div>
-                        <?php endif; ?>
-
-                        <?php if ($pinjam['status'] === 'menunggu'): ?>
-                            <div class="aksi-peminjaman">
-                                <form action="prosespeminjaman.php" method="POST">
-                                    <input type="hidden" name="id_pinjam" value="<?= (int) $pinjam['id_pinjam']; ?>">
-
-                                    <button type="submit" name="aksi" value="setujui" class="btn-setujui">
-                                        Setujui Pengajuan
-                                    </button>
-
-                                    <button type="submit" name="aksi" value="tolak" class="btn-tolak" onclick="return confirm('Yakin ingin menolak pengajuan ini?');">
-                                    Tolak
                                     </button>
                                 </form>
                             </div>
