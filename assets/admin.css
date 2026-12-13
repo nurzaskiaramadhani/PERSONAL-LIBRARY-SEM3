@@ -374,6 +374,61 @@ body{
     color: #172B4D;
 }
 
+/* SEARCH BUKU */
+.search-buku {
+    width: 100%;
+    margin: 25px 0;
+}
+
+.search-buku form {
+    display: flex;
+    gap: 10px;
+    max-width: 500px;
+}
+
+.search-buku input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid #D9DEE7;
+    border-radius: 7px;
+    background-color: #FFFFFF;
+    color: #172B4D;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.search-buku input:focus {
+    border-color: #172B4D;
+    box-shadow: 0 0 0 3px rgba(169, 199, 232, 0.25);
+}
+
+.search-buku input::placeholder {
+    color: #94A3B8;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.search-buku button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 7px;
+    background-color: #172B4D;
+    color: #FFFFFF;
+    font-family: 'Times New Roman', serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-buku button:hover {
+    background-color: #A9C7E8;
+    color: #172B4D;
+}
+
 /* CONTAINER TABEL */
 .tabel-container {
     width: 100%;
@@ -1012,4 +1067,761 @@ body{
 
 .item-detail-admin form {
     flex-shrink: 0;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - ADMIN PERSONAL LIBRARY
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   LAPTOP KECIL
+   Maksimal 1200px
+   ========================================= */
+
+@media screen and (max-width: 1200px) {
+
+    /* NAVBAR */
+    .navbar-admin {
+        padding: 18px 30px;
+    }
+
+    .navbar-admin ul {
+        gap: 4px;
+    }
+
+    .navbar-admin a {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+
+    /* DASHBOARD */
+    .dashboard {
+        padding: 10px 30px 40px;
+    }
+
+    .dashboard-header {
+        padding: 30px 30px 20px;
+    }
+
+    .dashboard-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* KELOLA BUKU */
+    .halaman-buku {
+        padding: 35px 30px;
+    }
+
+    /* FORM BUKU */
+    .form-buku {
+        padding: 35px 30px 50px;
+    }
+
+    /* PEMINJAMAN */
+    .halaman-peminjaman {
+        padding: 35px 30px;
+    }
+
+    .daftar-peminjaman {
+        gap: 18px;
+    }
+}
+
+
+/* =========================================
+   TABLET
+   Maksimal 768px
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* LOGIN */
+    .admin-login {
+        padding: 20px;
+    }
+
+    .login-container {
+        max-width: 400px;
+        padding: 32px;
+    }
+
+    .login-container h2 {
+        font-size: 27px;
+    }
+
+    /* NAVBAR */
+    .navbar-admin {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding: 20px 15px;
+    }
+
+    .logo-admin h2 {
+        font-size: 21px;
+    }
+
+    .navbar-admin ul {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .navbar-admin a {
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+
+    /* DASHBOARD */
+    .dashboard-header {
+        padding: 30px 25px 20px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 33px;
+    }
+
+    .dashboard-welcome {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .dashboard {
+        padding: 10px 25px 40px;
+    }
+
+    .dashboard-heading h2 {
+        font-size: 23px;
+    }
+
+    .dashboard-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .dashboard-card {
+        padding: 20px;
+    }
+
+    .dashboard-card > p {
+        font-size: 31px;
+    }
+
+    /* KELOLA BUKU */
+    .halaman-buku {
+        padding: 30px 20px;
+    }
+
+    .buku-header {
+        align-items: flex-start;
+    }
+
+    .buku-header h1 {
+        font-size: 33px;
+    }
+
+    .buku-deskripsi {
+        line-height: 1.7;
+    }
+
+    .tabel-container {
+        border-radius: 12px;
+    }
+
+    .tabel-buku {
+        min-width: 1050px;
+    }
+
+    /* FORM TAMBAH DAN EDIT BUKU */
+    .form-buku {
+        padding: 30px 20px 45px;
+    }
+
+    .form-buku-header h1 {
+        font-size: 33px;
+    }
+
+    .form-buku-container {
+        padding: 27px;
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    /* PEMINJAMAN */
+    .halaman-peminjaman {
+        padding: 30px 20px;
+    }
+
+    .peminjaman-header h1 {
+        font-size: 33px;
+    }
+
+    .daftar-peminjaman {
+        grid-template-columns: 1fr;
+    }
+
+    .kartu-peminjaman {
+        padding: 22px;
+    }
+
+    /* DETAIL PENGEMBALIAN */
+    .item-detail-admin {
+        gap: 15px;
+        padding: 15px;
+    }
+
+}
+
+
+/* =========================================
+   SMARTPHONE
+   Maksimal 480px
+   ========================================= */
+
+@media screen and (max-width: 480px) {
+
+    /* LOGIN */
+    .admin-login {
+        padding: 15px;
+    }
+
+    .login-container {
+        padding: 27px 20px;
+        border-radius: 16px;
+    }
+
+    .login-icon {
+        width: 58px;
+        height: 58px;
+        font-size: 26px;
+    }
+
+    .login-label {
+        font-size: 10px;
+    }
+
+    .login-container h2 {
+        font-size: 25px;
+    }
+
+    .login-description {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .login-group label {
+        font-size: 14px;
+    }
+
+    .login-group input {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .login-container form button {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+    .login-back {
+        font-size: 12px;
+    }
+
+    /* NAVBAR */
+    .navbar-admin {
+        padding: 17px 10px;
+        gap: 15px;
+    }
+
+    .logo-admin h2 {
+        font-size: 19px;
+    }
+
+    .navbar-admin ul {
+        gap: 4px;
+    }
+
+    .navbar-admin a {
+        padding: 8px 11px;
+        font-size: 11px;
+    }
+
+    /* DASHBOARD */
+    .dashboard-header {
+        padding: 25px 15px 18px;
+    }
+
+    .dashboard-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 28px;
+    }
+
+    .dashboard-welcome {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .dashboard {
+        padding: 10px 15px 35px;
+    }
+
+    .dashboard-heading h2 {
+        font-size: 21px;
+    }
+
+    .dashboard-heading p {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .dashboard-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .dashboard-card {
+        padding: 14px 12px;
+        border-radius: 12px;
+    }
+
+    .card-icon {
+        width: 37px;
+        height: 37px;
+        margin-bottom: 12px;
+        font-size: 18px;
+    }
+
+    .dashboard-card h3 {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .dashboard-card > p {
+        font-size: 27px;
+    }
+
+    .dashboard-card span {
+        font-size: 9px;
+        line-height: 1.5;
+    }
+
+    /* KELOLA BUKU */
+    .halaman-buku {
+        padding: 25px 12px;
+    }
+
+    .buku-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .buku-label {
+        font-size: 10px;
+    }
+
+    .buku-header h1 {
+        font-size: 29px;
+    }
+
+    .buku-deskripsi {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .btn-tambah {
+        align-self: flex-start;
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    /* SEARCH BUKU */
+    .search-buku {
+        margin: 20px 0;
+    }
+
+    .search-buku form {
+        width: 100%;
+        gap: 7px;
+    }
+
+    .search-buku input {
+        min-width: 0;
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .search-buku input::placeholder {
+        font-size: 10px;
+    }
+
+    .search-buku button {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+    /* TABEL */
+    .tabel-container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .tabel-buku {
+        min-width: 1000px;
+    }
+
+    .tabel-buku th {
+        padding: 13px 12px;
+        font-size: 13px;
+    }
+
+    .tabel-buku td {
+        padding: 12px;
+        font-size: 11px;
+    }
+
+    .cover-buku {
+        width: 45px;
+        height: 62px;
+    }
+
+    .btn-edit,
+    .btn-hapus {
+        padding: 7px 10px;
+        font-size: 12px;
+    }
+
+    /* FORM TAMBAH DAN EDIT BUKU */
+    .form-buku {
+        padding: 25px 12px 40px;
+    }
+
+    .form-buku-header {
+        margin-bottom: 20px;
+    }
+
+    .form-buku-header h1 {
+        font-size: 28px;
+    }
+
+    .form-buku-header > p {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .form-buku-container {
+        padding: 20px 14px;
+        border-radius: 13px;
+    }
+
+    .form-section {
+        margin-bottom: 27px;
+    }
+
+    .form-section h2 {
+        font-size: 21px;
+    }
+
+    .form-section > p {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .form-group label {
+        font-size: 14px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 11px;
+        font-size: 12px;
+    }
+
+    .form-group small {
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+    .form-group textarea {
+        min-height: 110px;
+    }
+
+    /* COVER PREVIEW */
+    .cover-preview-container {
+        padding: 12px;
+    }
+
+    .cover-preview {
+        width: 90px !important;
+        height: 125px !important;
+        max-width: 90px;
+        max-height: 125px;
+    }
+
+    .tanpa-cover-edit {
+        font-size: 11px;
+    }
+
+    /* REKOMENDASI */
+    .rekomendasi-option {
+        padding: 13px;
+        gap: 10px;
+    }
+
+    .rekomendasi-option span {
+        font-size: 14px;
+    }
+
+    .rekomendasi-note {
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+    /* TOMBOL FORM */
+    .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .btn-batal,
+    .btn-simpan {
+        width: 100%;
+        padding: 12px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    /* PEMINJAMAN */
+    .halaman-peminjaman {
+        padding: 25px 12px;
+    }
+
+    .peminjaman-header {
+        margin-bottom: 22px;
+    }
+
+    .peminjaman-label {
+        font-size: 10px;
+    }
+
+    .peminjaman-header h1 {
+        font-size: 29px;
+    }
+
+    .peminjaman-deskripsi {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .daftar-peminjaman {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .kartu-peminjaman {
+        padding: 17px 13px;
+        border-radius: 12px;
+    }
+
+    .kartu-peminjaman-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .kartu-peminjaman-header h2 {
+        font-size: 19px;
+    }
+
+    .status-peminjaman {
+        font-size: 10px;
+    }
+
+    .info-peminjaman {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 17px 0;
+    }
+
+    .info-peminjaman div:last-child {
+        grid-column: auto;
+    }
+
+    .info-peminjaman span {
+        font-size: 10px;
+    }
+
+    .info-peminjaman p {
+        font-size: 14px;
+    }
+
+    /* DETAIL BUKU PEMINJAMAN */
+    .detail-buku-peminjaman {
+        padding: 13px;
+    }
+
+    .detail-buku-peminjaman h3 {
+        font-size: 16px;
+    }
+
+    .detail-buku-peminjaman li {
+        flex-direction: column;
+        gap: 5px;
+        font-size: 11px;
+    }
+
+    .detail-buku-peminjaman li strong {
+        white-space: normal;
+    }
+
+    /* TOMBOL AKSI */
+    .aksi-peminjaman form {
+        flex-direction: column;
+    }
+
+    .btn-setujui,
+    .btn-tolak {
+        width: 100%;
+        padding: 11px;
+        font-size: 13px;
+    }
+
+    /* DATA KOSONG */
+    .peminjaman-kosong {
+        padding: 45px 15px;
+    }
+
+    .peminjaman-kosong h2 {
+        font-size: 20px;
+    }
+
+    .peminjaman-kosong p {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    /* DETAIL PENGEMBALIAN */
+    .daftar-detail-admin {
+        gap: 10px;
+    }
+
+    .item-detail-admin {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .item-detail-admin h4 {
+        font-size: 16px;
+    }
+
+    .item-detail-admin p {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .item-detail-admin form {
+        width: 100%;
+    }
+
+    .item-detail-admin form button {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================
+   SMARTPHONE SANGAT KECIL
+   Maksimal 360px
+   ========================================= */
+
+@media screen and (max-width: 360px) {
+
+    /* NAVBAR */
+    .navbar-admin a {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    .logo-admin h2 {
+        font-size: 17px;
+    }
+
+    /* DASHBOARD */
+    .dashboard-header h1 {
+        font-size: 25px;
+    }
+
+    .dashboard-card {
+        padding: 12px 10px;
+    }
+
+    .dashboard-card h3 {
+        font-size: 10px;
+    }
+
+    .dashboard-card > p {
+        font-size: 24px;
+    }
+
+    /* KELOLA BUKU */
+    .buku-header h1 {
+        font-size: 26px;
+    }
+
+    .search-buku button {
+        padding: 10px 11px;
+        font-size: 11px;
+    }
+
+    /* FORM */
+    .form-buku-header h1 {
+        font-size: 25px;
+    }
+
+    .form-buku-container {
+        padding: 17px 11px;
+    }
+
+    /* PEMINJAMAN */
+    .peminjaman-header h1 {
+        font-size: 26px;
+    }
+
+    .kartu-peminjaman {
+        padding: 14px 11px;
+    }
+
 }

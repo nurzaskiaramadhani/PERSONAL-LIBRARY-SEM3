@@ -7,9 +7,28 @@ if (!isset($_SESSION['id_admin'])) {
 
 include "../config/koneksi.php";
 
-$query = mysqli_query($conn, 
-    "SELECT * FROM buku ORDER BY judul ASC"
-);
+// Mengambil kata kunci pencarian
+$keyword = isset($_GET['keyword']) ? trim($_GET['keyword']) : '';
+
+// Query pencarian buku
+$sql = "
+    SELECT * FROM buku
+    WHERE judul LIKE ? OR penulis LIKE ?
+    ORDER BY judul ASC
+";
+
+$stmt = mysqli_prepare($conn, $sql);
+
+if (!$stmt) {
+    die("Query gagal: " . mysqli_error($conn));
+}
+
+$kataKunci = "%" . $keyword . "%";
+
+mysqli_stmt_bind_param($stmt, "ss", $kataKunci, $kataKunci);
+mysqli_stmt_execute($stmt);
+
+$query = mysqli_stmt_get_result($stmt);
 
 if (!$query) {
     die("Query gagal: " . mysqli_error($conn));
@@ -57,6 +76,13 @@ $currentPage = 'buku';
             <a href="tambahbuku.php" class="btn-tambah">
                 + TAMBAH BUKU
             </a>
+        </div>
+
+        <div class="search-buku">
+            <form action="buku.php" method="GET">
+                <input type="text" name="keyword" placeholder="Cari judul atau nama penulis..." value="<?= htmlspecialchars($keyword); ?>">
+                <button type="submit">CARI</button>
+            </form>
         </div>
 
         <div class="tabel-container">
@@ -130,7 +156,13 @@ $currentPage = 'buku';
 
                         <tr>
                             <td colspan="10" class="data-kosong">
-                                Belum ada data buku.
+                                <?php if ($keyword !== ''): ?>
+                                    Buku dengan kata kunci
+                                    "<?= htmlspecialchars($keyword); ?>"
+                                    tidak ditemukan.
+                                <?php else: ?>
+                                    Belum ada data buku.
+                                <?php endif; ?>
                             </td>
                         </tr>
 

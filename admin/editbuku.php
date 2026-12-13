@@ -48,7 +48,7 @@ if (isset($_POST['simpan'])) {
         $stmt = mysqli_prepare($conn,
             "SELECT COALESCE(SUM(jumlah), 0) AS sedang_dipinjam
              FROM detail_peminjaman
-             WHERE id_buku = ? AND status_detail = 'dipinjam'"
+             WHERE id_buku = ? AND status_detail IN ('dipinjam', 'menunggu_verifikasi')"
         );
 
         mysqli_stmt_bind_param($stmt, "i", $id);

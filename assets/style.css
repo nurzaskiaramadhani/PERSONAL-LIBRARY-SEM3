@@ -270,6 +270,56 @@ footer{
     padding: 20px;
 }
 
+.katalog-search {
+    max-width: 600px;
+    margin: 30px auto 40px;
+    padding: 0 20px;
+}
+
+.katalog-search form {
+    display: flex;
+    gap: 10px;
+}
+
+.katalog-search input {
+    flex: 1;
+    padding: 13px 16px;
+    border: 1px solid #D9DEE7;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    outline: none;
+}
+
+.katalog-search input:focus {
+    border-color: #172B4D;
+}
+
+.katalog-search button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background-color: #172B4D;
+    color: white;
+    font-family: 'Times New Roman', serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.katalog-search button:hover {
+    background-color: #A9C7E8;
+    color: #172B4D;
+}
+
+.katalog-kosong {
+    width: 100%;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    color: #64748B;
+    padding: 30px 10px;
+}
+
 /* Heading */
 
 .katalog-heading {
@@ -815,4 +865,1067 @@ footer{
     background-color: #FCEAEA;
     color: #B54747;
     border: 1px solid #F0C5C5;
+}
+
+.halaman-riwayat {
+    min-height: 75vh;
+    padding: 50px 8% 80px;
+    background-color: #EEF3F9;
+}
+
+/* HEADER RIWAYAT */
+
+.riwayat-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.riwayat-header .riwayat-label {
+    color: #64748B;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.riwayat-header h1 {
+    color: #172B4D;
+    font-family: 'Times New Roman', serif;
+    font-size: 42px;
+    font-weight: bold;
+    margin: 0 0 15px;
+}
+
+.riwayat-header > p:last-child {
+    color: #64748B;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+/* FORM PENCARIAN RIWAYAT */
+
+.form-riwayat {
+    max-width: 550px;
+    margin: 0 auto 40px;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border: 1px solid #D9DEE7;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(23, 43, 77, 0.05);
+}
+
+.form-riwayat form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-riwayat .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-riwayat .form-group label {
+    color: #172B4D;
+    font-family: 'Times New Roman', serif;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.form-riwayat .form-group input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #D9DEE7;
+    border-radius: 7px;
+    background-color: #FFFFFF;
+    color: #172B4D;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-riwayat .form-group input:focus {
+    border-color: #172B4D;
+    box-shadow: 0 0 0 3px rgba(169, 199, 232, 0.25);
+}
+
+.form-riwayat .form-group input::placeholder {
+    color: #A0AAB8;
+    font-weight: 300;
+}
+
+/* TOMBOL CARI */
+
+.btn-cari-riwayat {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background-color: #172B4D;
+    color: #FFFFFF;
+    font-family: 'Times New Roman', serif;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-cari-riwayat:hover {
+    background-color: #A9C7E8;
+    color: #172B4D;
+}
+
+/* PESAN ERROR DAN SUKSES */
+
+.halaman-riwayat .pesan-error,
+.halaman-riwayat .pesan-sukses {
+    max-width: 550px;
+    box-sizing: border-box;
+    margin: 20px auto;
+    padding: 14px 18px;
+    border-radius: 7px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.halaman-riwayat .pesan-error {
+    color: #991B1B;
+    background-color: #FEF2F2;
+    border: 1px solid #FECACA;
+}
+
+.halaman-riwayat .pesan-sukses {
+    color: #166534;
+    background-color: #F0FDF4;
+    border: 1px solid #BBF7D0;
+}
+
+/* HASIL RIWAYAT */
+
+.hasil-riwayat {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border: 1px solid #D9DEE7;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(23, 43, 77, 0.05);
+}
+
+/* HEADER DETAIL PEMINJAMAN */
+
+.riwayat-detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.riwayat-detail-header h2 {
+    margin: 0;
+    color: #172B4D;
+    font-family: 'Times New Roman', serif;
+    font-size: 25px;
+}
+
+/* STATUS PEMINJAMAN */
+
+.status-peminjaman {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 20px;
+    background-color: #E0F2FE;
+    color: #075985;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+/* INFORMASI PEMINJAMAN */
+
+.informasi-riwayat {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    padding: 25px 0;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.informasi-riwayat > div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.informasi-riwayat span {
+    color: #64748B;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+}
+
+.informasi-riwayat p {
+    margin: 0;
+    color: #172B4D;
+    font-family: 'Times New Roman', serif;
+    font-size: 16px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+/* DAFTAR BUKU */
+
+.buku-riwayat {
+    padding-top: 25px;
+}
+
+.buku-riwayat > h3 {
+    margin: 0 0 20px;
+    color: #172B4D;
+    font-family: 'Times New Roman', serif;
+    font-size: 22px;
+}
+
+.item-buku-riwayat {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    margin-bottom: 15px;
+    padding: 22px;
+    background-color: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+}
+
+.item-buku-riwayat > div {
+    min-width: 0;
+}
+
+.item-buku-riwayat h4 {
+    margin: 0 0 12px;
+    color: #172B4D;
+    font-family: 'Times New Roman', serif;
+    font-size: 19px;
+}
+
+.item-buku-riwayat p {
+    margin: 7px 0;
+    color: #64748B;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1.7;
+}
+
+.item-buku-riwayat > div:nth-child(2) {
+    text-align: right;
+}
+
+.item-buku-riwayat > div:nth-child(2) > span {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background-color: #E0F2FE;
+    color: #075985;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+/* TOMBOL KONFIRMASI PENGEMBALIAN */
+
+.item-buku-riwayat form {
+    margin-top: 14px;
+}
+
+.item-buku-riwayat form button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #172B4D;
+    color: #FFFFFF;
+    font-family: 'Times New Roman', serif;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.item-buku-riwayat form button:hover {
+    background-color: #A9C7E8;
+    color: #172B4D;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - PERSONAL LIBRARY
+   ========================================= */
+
+/* Mencegah elemen melebar keluar layar */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   LAPTOP KECIL DAN TABLET LANDSCAPE
+   Maksimal 1024px
+   ========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    /* Header */
+    .site-header {
+        padding: 25px 15px 10px;
+    }
+
+    .header-brand h1 {
+        font-size: 27px;
+    }
+
+    /* Hero */
+    .hero {
+        margin: 0 20px 50px;
+        padding: 45px 35px;
+        gap: 25px;
+    }
+
+    .hero-content h2 {
+        font-size: 36px;
+    }
+
+    .hero-books {
+        min-height: 280px;
+        padding: 25px 15px;
+    }
+
+    .hero-book-card img {
+        max-width: 100%;
+        max-height: 190px;
+        object-fit: contain;
+    }
+
+    /* Rekomendasi */
+    .book-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    /* Katalog */
+    .katalog-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    /* Detail buku */
+    .detail-konten {
+        gap: 30px;
+        padding: 30px;
+    }
+
+    .cover-detail {
+        max-width: 230px;
+    }
+
+    /* Riwayat */
+    .halaman-riwayat {
+        padding: 40px 5% 80px;
+    }
+}
+
+
+/* =========================================
+   TABLET PORTRAIT
+   Maksimal 768px
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* Header */
+    .site-header {
+        padding: 22px 15px 8px;
+    }
+
+    .header-brand h1 {
+        font-size: 25px;
+        letter-spacing: 1.5px;
+    }
+
+    .site-header p {
+        font-size: 13px;
+    }
+
+    /* Navbar */
+    .navbar-pengunjung {
+        width: calc(100% - 30px);
+        max-width: 500px;
+        margin: 12px auto 30px;
+    }
+
+    .navbar-pengunjung ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 3px;
+    }
+
+    .navbar-pengunjung a {
+        padding: 9px 15px;
+        font-size: 13px;
+    }
+
+    /* Hero */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        margin: 0 15px 45px;
+        padding: 40px 25px;
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h2 {
+        font-size: 34px;
+    }
+
+    .hero-description {
+        max-width: 100%;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .hero-label {
+        font-size: 11px;
+    }
+
+    .hero-illustration {
+        width: 100%;
+    }
+
+    .hero-books {
+        width: 100%;
+        min-height: 240px;
+        max-width: 420px;
+    }
+
+    .hero-book-card img {
+        max-height: 180px;
+    }
+
+    /* Rekomendasi */
+    .rekomendasi {
+        padding: 15px;
+        margin-bottom: 50px;
+    }
+
+    .rekomendasi h2 {
+        font-size: 26px;
+    }
+
+    .rekomendasi > p {
+        font-size: 13px;
+    }
+
+    .book-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .book-card {
+        padding: 13px;
+    }
+
+    .book-card img {
+        height: 200px;
+    }
+
+    .book-card h3 {
+        font-size: 16px;
+    }
+
+    /* Katalog */
+    .katalog-page {
+        padding: 15px;
+    }
+
+    .katalog-heading {
+        margin-bottom: 30px;
+    }
+
+    .katalog-heading h1 {
+        font-size: 30px;
+    }
+
+    .katalog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .kartu-buku {
+        padding: 13px;
+    }
+
+    .info-buku h3 {
+        font-size: 18px;
+    }
+
+    /* Pencarian katalog */
+    .katalog-search {
+        padding: 0 15px;
+        margin: 25px auto 30px;
+    }
+
+    /* Detail buku */
+    .detail-konten {
+        flex-direction: column;
+        align-items: center;
+        padding: 25px;
+        gap: 30px;
+    }
+
+    .cover-detail {
+        max-width: 220px;
+    }
+
+    .detail-konten .cover-kosong {
+        max-width: 220px;
+    }
+
+    .informasi-buku {
+        width: 100%;
+    }
+
+    .informasi-buku h1 {
+        font-size: 28px;
+    }
+
+    .informasi-buku > p {
+        font-size: 14px;
+    }
+
+    /* Form peminjaman */
+    .form-peminjaman {
+        padding: 15px;
+    }
+
+    .form-heading h1 {
+        font-size: 29px;
+    }
+
+    .form-konten {
+        padding: 25px;
+    }
+
+    .pilihan-buku {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    /* Riwayat */
+    .halaman-riwayat {
+        padding: 35px 20px 80px;
+    }
+
+    .riwayat-header h1 {
+        font-size: 34px;
+    }
+
+    .hasil-riwayat {
+        padding: 22px;
+    }
+
+    .riwayat-detail-header h2 {
+        font-size: 22px;
+    }
+
+    .item-buku-riwayat {
+        padding: 17px;
+        gap: 15px;
+    }
+
+}
+
+
+/* =========================================
+   SMARTPHONE
+   Maksimal 480px
+   ========================================= */
+
+@media screen and (max-width: 480px) {
+
+    /* Header */
+    .site-header {
+        padding: 20px 10px 8px;
+    }
+
+    .header-brand h1 {
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    .site-header p {
+        font-size: 11px;
+    }
+
+    /* Navbar */
+    .navbar-pengunjung {
+        width: calc(100% - 24px);
+        padding: 5px;
+        margin-bottom: 25px;
+    }
+
+    .navbar-pengunjung ul {
+        gap: 2px;
+    }
+
+    .navbar-pengunjung a {
+        padding: 8px 11px;
+        font-size: 11px;
+    }
+
+    /* Hero */
+    .hero {
+        margin: 0 12px 35px;
+        padding: 30px 18px;
+        border-radius: 18px;
+    }
+
+    .hero-content h2 {
+        font-size: 29px;
+    }
+
+    .hero-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-books {
+        min-height: 180px;
+        padding: 20px 12px;
+        gap: 8px;
+        border-radius: 18px;
+    }
+
+    .hero-book-card img {
+        max-height: 135px;
+    }
+
+    /* Rekomendasi */
+    .rekomendasi {
+        padding: 10px 12px;
+    }
+
+    .rekomendasi h2 {
+        font-size: 23px;
+    }
+
+    .rekomendasi > p {
+        font-size: 12px;
+    }
+
+    .book-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .book-card {
+        padding: 10px;
+        border-radius: 12px;
+    }
+
+    .book-card img {
+        height: 155px;
+        margin-bottom: 10px;
+    }
+
+    .book-card h3 {
+        font-size: 14px;
+    }
+
+    .book-card p {
+        font-size: 11px;
+    }
+
+    .book-card a {
+        font-size: 11px;
+    }
+
+    /* Katalog */
+    .katalog-page {
+        padding: 10px 12px;
+    }
+
+    .katalog-heading h1 {
+        font-size: 27px;
+    }
+
+    .katalog-label {
+        font-size: 10px;
+    }
+
+    .katalog-heading > p:last-child {
+        font-size: 12px;
+    }
+
+    .katalog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .kartu-buku {
+        padding: 10px;
+        border-radius: 12px;
+    }
+
+    .kartu-buku .book-cover {
+        margin-bottom: 12px;
+    }
+
+    .info-buku h3 {
+        font-size: 15px;
+    }
+
+    .penulis-buku,
+    .tahun-buku,
+    .stok-buku {
+        font-size: 11px;
+    }
+
+    .btn-detail {
+        padding: 9px 8px;
+        font-size: 11px;
+        margin-top: 12px;
+    }
+
+    /* Pencarian katalog */
+    .katalog-search {
+        padding: 0 12px;
+    }
+
+    .katalog-search form {
+        gap: 7px;
+    }
+
+    .katalog-search input {
+        min-width: 0;
+        padding: 11px;
+        font-size: 12px;
+    }
+
+    .katalog-search button {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    /* Detail buku */
+    .detail-buku {
+        padding: 12px;
+    }
+
+    .detail-konten {
+        padding: 20px 16px;
+        border-radius: 15px;
+    }
+
+    .cover-detail {
+        max-width: 180px;
+    }
+
+    .detail-konten .cover-kosong {
+        max-width: 180px;
+    }
+
+    .informasi-buku h1 {
+        font-size: 25px;
+    }
+
+    .informasi-buku > p {
+        font-size: 13px;
+    }
+
+    .informasi-buku h3 {
+        font-size: 18px;
+    }
+
+    .informasi-buku h3 + p {
+        font-size: 13px;
+    }
+
+    .btn-pinjam {
+        font-size: 12px;
+        padding: 10px 20px;
+    }
+
+    /* Form peminjaman */
+    .form-peminjaman {
+        padding: 12px;
+        margin-bottom: 80px;
+    }
+
+    .form-heading h1 {
+        font-size: 26px;
+    }
+
+    .form-heading > p:last-child {
+        font-size: 13px;
+    }
+
+    .form-konten {
+        padding: 18px 14px;
+        border-radius: 15px;
+    }
+
+    .identitas-peminjam h2,
+    .pilihan-heading h2 {
+        font-size: 20px;
+    }
+
+    .identitas-peminjam > p,
+    .pilihan-heading > p {
+        font-size: 12px;
+    }
+
+    .form-group label,
+    .jumlah-pilihan label {
+        font-size: 13px;
+    }
+
+    .form-group input {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .pilihan-buku {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .informasi-pilihan h3 {
+        font-size: 16px;
+    }
+
+    .informasi-pilihan p {
+        font-size: 12px;
+    }
+
+    .jumlah-pilihan {
+        width: 100%;
+    }
+
+    .jumlah-pilihan input {
+        padding: 11px;
+        font-size: 13px;
+    }
+
+    .catatan-peminjaman {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .btn-kirim {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    /* Riwayat */
+    .halaman-riwayat {
+        padding: 30px 12px 80px;
+    }
+
+    .riwayat-header {
+        margin-bottom: 25px;
+    }
+
+    .riwayat-header h1 {
+        font-size: 29px;
+    }
+
+    .riwayat-header .riwayat-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .riwayat-header > p:last-child {
+        font-size: 11px;
+    }
+
+    .form-riwayat {
+        padding: 20px 15px;
+        margin-bottom: 25px;
+    }
+
+    .form-riwayat .form-group label {
+        font-size: 14px;
+    }
+
+    .form-riwayat .form-group input {
+        font-size: 11px;
+    }
+
+    .btn-cari-riwayat {
+        font-size: 13px;
+    }
+
+    .hasil-riwayat {
+        padding: 17px 13px;
+    }
+
+    .riwayat-detail-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .riwayat-detail-header h2 {
+        font-size: 20px;
+    }
+
+    .status-peminjaman {
+        font-size: 10px;
+    }
+
+    .informasi-riwayat {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    .informasi-riwayat span {
+        font-size: 11px;
+    }
+
+    .informasi-riwayat p {
+        font-size: 14px;
+    }
+
+    .buku-riwayat > h3 {
+        font-size: 19px;
+    }
+
+    .item-buku-riwayat {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .item-buku-riwayat h4 {
+        font-size: 17px;
+    }
+
+    .item-buku-riwayat p {
+        font-size: 11px;
+    }
+
+    .item-buku-riwayat > div:nth-child(2) {
+        text-align: left;
+    }
+
+    .item-buku-riwayat > div:nth-child(2) > span {
+        font-size: 10px;
+    }
+
+    .item-buku-riwayat form button {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    /* Notifikasi */
+    .pesan-sukses,
+    .pesan-error {
+        font-size: 12px;
+        padding: 12px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 12px 10px;
+        font-size: 11px;
+    }
+
+}
+
+
+/* =========================================
+   SMARTPHONE SANGAT KECIL
+   Maksimal 360px
+   ========================================= */
+
+@media screen and (max-width: 360px) {
+
+    .header-brand h1 {
+        font-size: 19px;
+    }
+
+    .navbar-pengunjung a {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    .hero-content h2 {
+        font-size: 25px;
+    }
+
+    .hero-books {
+        min-height: 150px;
+    }
+
+    .hero-book-card img {
+        max-height: 110px;
+    }
+
+    .book-card img {
+        height: 130px;
+    }
+
+    .book-card h3 {
+        font-size: 13px;
+    }
+
+    .info-buku h3 {
+        font-size: 14px;
+    }
+
+    .katalog-heading h1 {
+        font-size: 24px;
+    }
+
+    .form-heading h1 {
+        font-size: 23px;
+    }
+
+    .riwayat-header h1 {
+        font-size: 26px;
+    }
+
 }
